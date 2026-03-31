@@ -1,16 +1,23 @@
-## Hi there 👋
+# Olá, eu sou o João Gabriel! 👋
 
-<!--
-**santannadeveloper/santannadeveloper** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Engenharia de Software** focado em construir aplicações robustas e escaláveis. Atualmente, estou mergulhando no ecossistema Java e explorando tecnologias modernas de front-end.
 
-Here are some ideas to get you started:
+### 🚀 Sobre mim
+- 🎓 Cursando Engenharia de Software (Início em 2026).
+- 💻 Focado em **Java (Spring Boot)** e **Next.js/React**.
+- 🛠️ Experiência com bancos de dados **PostgreSQL** e ORM **Hibernate**.
+- 🤖 Entusiasta do uso de **IA** para produtividade e aprendizado acelerado.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tecnologias e Ferramentas
+- **Linguagens:** Java, TypeScript, JavaScript.
+- **Backend:** Spring Boot, REST APIs.
+- **Frontend:** Next.js, React, Tailwind CSS.
+- **Banco de Dados:** PostgreSQL, SQL.
+- **Outros:** Git, GitHub, Metodologias Ágeis.
+
+### 📫 Como me encontrar
+- [LinkedIn](www.linkedin.com/in/santannadeveloper)
+- [E-mail](jgsantannadev@gmail.com)
+
+---
+*"Buscando resolver problemas reais através do código e da colaboração."*
